@@ -11,8 +11,9 @@ def calendar_discovery_build(mocker):
 
 
 def test_calendar_init(mocker, calendar_discovery_build):
-    Calendar(credentials_file="credential.json")
+    calendar = Calendar(credentials_file="credential.json", calendar_id="id")
 
     calendar_discovery_build.assert_called_with(
         "calendar", "v3", mocker.sentinel.credentials
     )
+    assert "id" == calendar._id
