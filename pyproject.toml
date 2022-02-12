@@ -15,6 +15,7 @@ google-auth-oauthlib = "^0.4.6"
 
 [tool.poetry.dev-dependencies]
 pytest = "6.2.5"
+pytest-mock = "^3.7.0"
 flake8 = "^4.0.1"
 black = "^22.1.0"
 isort = "^5.10.1"
