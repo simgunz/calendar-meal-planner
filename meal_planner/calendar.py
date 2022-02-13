@@ -7,5 +7,5 @@ class Calendar:
         credentials = service_account.Credentials.from_service_account_file(
             credentials_file, scopes=["https://www.googleapis.com/auth/calendar"]
         )
-        self.service = build("calendar", "v3", credentials)
+        self.service = build("calendar", "v3", credentials=credentials)
         self._id = calendar_id
