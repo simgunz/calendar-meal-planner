@@ -1,5 +1,7 @@
+import google_auth_httplib2
 from google.oauth2 import service_account
 from googleapiclient.discovery import build
+from googleapiclient.http import build_http
 
 
 class Calendar:
@@ -7,5 +9,6 @@ class Calendar:
         credentials = service_account.Credentials.from_service_account_file(
             credentials_file, scopes=["https://www.googleapis.com/auth/calendar"]
         )
-        self.service = build("calendar", "v3", credentials=credentials)
+        http = google_auth_httplib2.AuthorizedHttp(credentials, http=build_http())
+        self.service = build("calendar", "v3", http=http)
         self._id = calendar_id
