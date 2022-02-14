@@ -1,3 +1,5 @@
+import datetime
+
 import google_auth_httplib2
 from google.oauth2 import service_account
 from googleapiclient.discovery import build
@@ -12,3 +14,12 @@ class Calendar:
         http = google_auth_httplib2.AuthorizedHttp(credentials, http=build_http())
         self.service = build("calendar", "v3", http=http)
         self._id = calendar_id
+
+    def last_event(self):
+        events_result = (
+            self.service.events()
+            .list(calendarId=self._id, singleEvents=True, orderBy="startTime")
+            .execute()
+        )
+        datetime_last_event = events_result.get("items", [])[-1]["start"]["dateTime"]
+        return datetime.datetime.fromisoformat(datetime_last_event).date()

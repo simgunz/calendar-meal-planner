@@ -1,0 +1,107 @@
+{
+  "kind": "calendar#events",
+  "etag": "\"CALENDAR_ETAG\"",
+  "summary": "Week Menu",
+  "updated": "2022-02-19T08:39:00.953Z",
+  "timeZone": "Europe/Stockholm",
+  "accessRole": "writer",
+  "defaultReminders": [],
+  "items": [
+    {
+      "kind": "calendar#event",
+      "etag": "\"EVENT_ETAG\"",
+      "id": "EVENT_ID",
+      "status": "confirmed",
+      "htmlLink": "https://www.google.com/calendar/event?eid=HTML_LINK_EID",
+      "created": "2022-02-19T08:27:00.000Z",
+      "updated": "2022-02-19T08:30:47.354Z",
+      "summary": "Pizza",
+      "creator": {
+        "email": "user@gmail.com"
+      },
+      "organizer": {
+        "email": "ID@group.calendar.google.com",
+        "displayName": "Week Menu",
+        "self": true
+      },
+      "start": {
+        "dateTime": "2022-02-20T20:00:00+01:00",
+        "timeZone": "Europe/Stockholm"
+      },
+      "end": {
+        "dateTime": "2022-02-20T21:00:00+01:00",
+        "timeZone": "Europe/Stockholm"
+      },
+      "iCalUID": "ICAL_UID",
+      "sequence": 1,
+      "reminders": {
+        "useDefault": true
+      },
+      "eventType": "default"
+    },
+    {
+      "kind": "calendar#event",
+      "etag": "\"EVENT_ETAG\"",
+      "id": "EVENT_ID",
+      "status": "confirmed",
+      "htmlLink": "https://www.google.com/calendar/event?eid=HTML_LINK_EID",
+      "created": "2022-02-19T08:32:09.000Z",
+      "updated": "2022-02-19T08:32:19.005Z",
+      "summary": "Pasta alla carbonara",
+      "creator": {
+        "email": "user@gmail.com"
+      },
+      "organizer": {
+        "email": "ID@group.calendar.google.com",
+        "displayName": "Week Menu",
+        "self": true
+      },
+      "start": {
+        "dateTime": "2022-02-21T13:00:00+01:00",
+        "timeZone": "Europe/Stockholm"
+      },
+      "end": {
+        "dateTime": "2022-02-21T14:00:00+01:00",
+        "timeZone": "Europe/Stockholm"
+      },
+      "iCalUID": "ICAL_UID",
+      "sequence": 0,
+      "reminders": {
+        "useDefault": true
+      },
+      "eventType": "default"
+    },
+    {
+      "kind": "calendar#event",
+      "etag": "\"EVENT_ETAG\"",
+      "id": "EVENT_ID",
+      "status": "confirmed",
+      "htmlLink": "https://www.google.com/calendar/event?eid=HTML_LINK_EID",
+      "created": "2022-02-19T08:25:53.000Z",
+      "updated": "2022-02-19T08:30:49.594Z",
+      "summary": "Pollo alle mandorle",
+      "creator": {
+        "email": "user@gmail.com"
+      },
+      "organizer": {
+        "email": "ID@group.calendar.google.com",
+        "displayName": "Week Menu",
+        "self": true
+      },
+      "start": {
+        "dateTime": "2022-02-21T20:00:00+01:00",
+        "timeZone": "Europe/Stockholm"
+      },
+      "end": {
+        "dateTime": "2022-02-21T21:00:00+01:00",
+        "timeZone": "Europe/Stockholm"
+      },
+      "iCalUID": "ICAL_UID",
+      "sequence": 3,
+      "reminders": {
+        "useDefault": true
+      },
+      "eventType": "default"
+    }
+  ]
+}
