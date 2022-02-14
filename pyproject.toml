@@ -9,6 +9,7 @@ repository = "https://github.com/simgunz/meal-planner"
 
 [tool.poetry.dependencies]
 python = "^3.9"
+click = "^8.0.3"
 google-api-python-client = "^2.37.0"
 google-auth-httplib2 = "^0.1.0"
 google-auth-oauthlib = "^0.4.6"
