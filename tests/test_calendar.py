@@ -4,7 +4,7 @@ import pytest
 
 from googleapiclient.http import HttpMock
 
-from meal_planner.calendar import Calendar
+from mealplanner.calendar import Calendar
 
 
 @pytest.fixture
@@ -14,7 +14,7 @@ def data_dir():
 
 @pytest.fixture
 def calendar_discovery_build(mocker):
-    mock = mocker.patch("meal_planner.calendar.build")
+    mock = mocker.patch("mealplanner.calendar.build")
     mock.return_value = mocker.sentinel.service
     return mock
 
@@ -29,7 +29,7 @@ def test_calendar_init(mocker, calendar_discovery_build):
 def test_last_event(mocker, data_dir):
     events_list_json = data_dir / "calendar-events-list.json"
     http = HttpMock(events_list_json, {"status": "200"})
-    mock = mocker.patch("meal_planner.calendar.google_auth_httplib2.AuthorizedHttp")
+    mock = mocker.patch("mealplanner.calendar.google_auth_httplib2.AuthorizedHttp")
     mock.return_value = http
 
     calendar = Calendar(credentials_file="credential.json", calendar_id="id")

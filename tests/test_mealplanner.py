@@ -1,4 +1,5 @@
-from meal_planner import meal_planner
+from mealplanner import mealplanner
+
 
 def test_content():
     """Sample pytest test function with the pytest fixture as an argument."""
