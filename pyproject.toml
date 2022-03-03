@@ -1,5 +1,5 @@
 [tool.poetry]
-name = "Meal Planner"
+name = "meal_planner"
 version = "0.1.0"
 description = "A script to generate a meal plan for the week in google calendar"
 authors = ["Simone Gaiarin <simgunz@gmail.com>"]
