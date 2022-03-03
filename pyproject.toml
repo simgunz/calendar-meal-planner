@@ -22,6 +22,9 @@ black = "^22.1.0"
 isort = "^5.10.1"
 pre-commit = "^2.17.0"
 
+[tool.poetry.scripts]
+mealplanner = "mealplanner.mealplanner:main"
+
 [build-system]
 requires = ["poetry>=1.0.0"]
 build-backend = "poetry.core.masonry.api"
