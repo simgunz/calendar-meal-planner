@@ -1,4 +1,4 @@
-import datetime
+from datetime import datetime
 
 import google_auth_httplib2
 from google.oauth2 import service_account
@@ -22,7 +22,7 @@ class Calendar:
             .execute()
         )
         datetime_last_event = events_result.get("items", [])[-1]["start"]["dateTime"]
-        return datetime.datetime.fromisoformat(datetime_last_event).date()
+        return datetime.fromisoformat(datetime_last_event).date()
 
 
 class Event:
