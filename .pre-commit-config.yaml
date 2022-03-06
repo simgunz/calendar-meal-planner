@@ -32,3 +32,11 @@ repos:
         entry: poetry run isort --filter-files
         require_serial: true
         types: [cython, pyi, python]
+  - repo: local
+    hooks:
+      - id: mypy
+        name: mypy
+        language: system
+        entry: poetry run mypy --ignore-missing-imports --scripts-are-module
+        require_serial: true
+        types_or: [python, pyi]
