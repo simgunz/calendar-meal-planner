@@ -23,3 +23,12 @@ class Calendar:
         )
         datetime_last_event = events_result.get("items", [])[-1]["start"]["dateTime"]
         return datetime.datetime.fromisoformat(datetime_last_event).date()
+
+
+class Event:
+    def __init__(self, start, end, timeZone, summary, description):
+        self._start = start
+        self._end = end
+        self._timeZone = timeZone
+        self._summary = summary
+        self._description = description
