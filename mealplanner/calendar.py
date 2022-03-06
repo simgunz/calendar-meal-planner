@@ -32,3 +32,11 @@ class Event:
         self._timeZone = timeZone
         self._summary = summary
         self._description = description
+
+    def to_dict(self):
+        return {
+            "summary": self._summary,
+            "description": self._description,
+            "start": {"dateTime": self._start.isoformat(), "timeZone": self._timeZone},
+            "end": {"dateTime": self._end.isoformat(), "timeZone": self._timeZone},
+        }
