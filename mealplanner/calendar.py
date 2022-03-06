@@ -1,4 +1,5 @@
-from datetime import datetime
+from datetime import date, datetime
+from typing import Any
 
 import google_auth_httplib2
 from google.oauth2 import service_account
@@ -7,7 +8,7 @@ from googleapiclient.http import build_http
 
 
 class Calendar:
-    def __init__(self, credentials_file, calendar_id) -> None:
+    def __init__(self, credentials_file: str, calendar_id: str) -> None:
         credentials = service_account.Credentials.from_service_account_file(
             credentials_file, scopes=["https://www.googleapis.com/auth/calendar"]
         )
@@ -15,7 +16,7 @@ class Calendar:
         self.service = build("calendar", "v3", http=http)
         self._id = calendar_id
 
-    def last_event(self):
+    def last_event(self) -> date:
         events_result = (
             self.service.events()
             .list(calendarId=self._id, singleEvents=True, orderBy="startTime")
@@ -26,14 +27,21 @@ class Calendar:
 
 
 class Event:
-    def __init__(self, start, end, timeZone, summary, description):
+    def __init__(
+        self,
+        start: datetime,
+        end: datetime,
+        timeZone: str,
+        summary: str,
+        description: str,
+    ) -> None:
         self._start = start
         self._end = end
         self._timeZone = timeZone
         self._summary = summary
         self._description = description
 
-    def to_dict(self):
+    def to_dict(self) -> dict[str, Any]:
         return {
             "summary": self._summary,
             "description": self._description,

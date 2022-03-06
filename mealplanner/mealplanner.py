@@ -16,6 +16,6 @@ from .calendar import Calendar
 @click_config_file.configuration_option(
     config_file_name=str(PurePath(appdirs.user_config_dir()) / "mealplannerrc")
 )
-def main(credentials, menu_calendar_id):
+def main(credentials: str, menu_calendar_id: str) -> None:
     calendar_menu = Calendar(credentials, menu_calendar_id)
     print("Last event on calendar menu was: " + calendar_menu.last_event().isoformat())
