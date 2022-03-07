@@ -53,3 +53,8 @@ class Calendar:
         self.service.events().insert(
             calendarId=self._id, body=event.to_dict()
         ).execute()
+
+    def add_events(self, events: list[Event]) -> None:
+        events_service = self.service.events()
+        for event in events:
+            events_service.insert(calendarId=self._id, body=event.to_dict()).execute()
