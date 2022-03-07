@@ -48,3 +48,8 @@ class Calendar:
         )
         datetime_last_event = events_result.get("items", [])[-1]["start"]["dateTime"]
         return datetime.fromisoformat(datetime_last_event).date()
+
+    def add_event(self, event: Event) -> None:
+        self.service.events().insert(
+            calendarId=self._id, body=event.to_dict()
+        ).execute()
