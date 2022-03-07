@@ -10,11 +10,11 @@ def test_event():
     description = "Put the chicken and almond in the pan."
     timeZone = "Europe/Rome"
     event = Event(start, end, timeZone, summary, description)
-    assert start == event._start
-    assert end == event._end
-    assert timeZone == event._timeZone
-    assert summary == event._summary
-    assert description == event._description
+    assert start == event.start
+    assert end == event.end
+    assert timeZone == event.timeZone
+    assert summary == event.summary
+    assert description == event.description
 
 
 def test_event_to_dict():

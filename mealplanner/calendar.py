@@ -16,18 +16,18 @@ class Event:
         summary: str,
         description: str,
     ) -> None:
-        self._start = start
-        self._end = end
-        self._timeZone = timeZone
-        self._summary = summary
-        self._description = description
+        self.start = start
+        self.end = end
+        self.timeZone = timeZone
+        self.summary = summary
+        self.description = description
 
     def to_dict(self) -> dict[str, Any]:
         return {
-            "summary": self._summary,
-            "description": self._description,
-            "start": {"dateTime": self._start.isoformat(), "timeZone": self._timeZone},
-            "end": {"dateTime": self._end.isoformat(), "timeZone": self._timeZone},
+            "summary": self.summary,
+            "description": self.description,
+            "start": {"dateTime": self.start.isoformat(), "timeZone": self.timeZone},
+            "end": {"dateTime": self.end.isoformat(), "timeZone": self.timeZone},
         }
 
 
